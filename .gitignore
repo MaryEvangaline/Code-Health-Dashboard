@@ -1,0 +1,26 @@
+# Secrets: ignore real env files in every directory, keep the examples
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+backend/repos/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.log
+
+# Editors / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
